@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+/* Limpar estilos globais que podem interferir no layout da grade */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: #f8fafc; /* slate-50 */
+  color: #0f172a; /* slate-900 */
+}
+
+#root {
+  width: 100%;
+}

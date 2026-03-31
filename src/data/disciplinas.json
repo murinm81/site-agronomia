@@ -1,0 +1,513 @@
+[
+  {
+    "id": "FCA1111",
+    "nome": "INTRODUÇÃO À ENGENHARIA AGRONÔMICA",
+    "ano": 1,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 2,
+    "horas": 30,
+    "prerequisitos": []
+  },
+  {
+    "id": "FCA1112",
+    "nome": "ECOLOGIA",
+    "ano": 1,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 2,
+    "horas": 30,
+    "prerequisitos": []
+  },
+  {
+    "id": "FCA1213",
+    "nome": "DESENHO TÉCNICO",
+    "ano": 1,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 2,
+    "horas": 30,
+    "prerequisitos": []
+  },
+  {
+    "id": "FCA1214",
+    "nome": "MATEMÁTICA I",
+    "ano": 1,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 2,
+    "horas": 30,
+    "prerequisitos": []
+  },
+  {
+    "id": "FCA1115",
+    "nome": "MORFOLOGIA E ANATOMIA VEGETAL",
+    "ano": 1,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": []
+  },
+  {
+    "id": "FCA1116",
+    "nome": "BIOLOGIA CELULAR",
+    "ano": 1,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 2,
+    "horas": 30,
+    "prerequisitos": []
+  },
+  {
+    "id": "FCA1217",
+    "nome": "QUÍMICA GERAL",
+    "ano": 1,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": []
+  },
+  {
+    "id": "FCA1218",
+    "nome": "CIÊNCIAS SOCIAIS",
+    "ano": 1,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 2,
+    "horas": 30,
+    "prerequisitos": []
+  },
+  {
+    "id": "FCA1119",
+    "nome": "GEOLOGIA GERAL",
+    "ano": 1,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 3,
+    "horas": 45,
+    "prerequisitos": []
+  },
+  {
+    "id": "FCA1110",
+    "nome": "ZOOLOGIA GERAL",
+    "ano": 1,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": []
+  },
+  {
+    "id": "FCA1221",
+    "nome": "MATEMÁTICA II",
+    "ano": 1,
+    "semestre": 2,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": ["FCA1214"]
+  },
+  {
+    "id": "FCA1222",
+    "nome": "ESTATÍSTICA",
+    "ano": 1,
+    "semestre": 2,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": []
+  },
+  {
+    "id": "FCA1123",
+    "nome": "SISTEMÁTICA VEGETAL",
+    "ano": 1,
+    "semestre": 2,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": ["FCA1115"]
+  },
+  {
+    "id": "FCA1224",
+    "nome": "FÍSICA",
+    "ano": 1,
+    "semestre": 2,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": []
+  },
+  {
+    "id": "FCA1225",
+    "nome": "QUÍMICA ANALÍTICA QUANTITATIVA",
+    "ano": 1,
+    "semestre": 2,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": ["FCA1217"]
+  },
+  {
+    "id": "FCA1126",
+    "nome": "TOPOGRAFIA E SENSORIAMENTO REMOTO",
+    "ano": 1,
+    "semestre": 2,
+    "obrigat": true,
+    "creditos": 3,
+    "horas": 45,
+    "prerequisitos": ["FCA1213"]
+  },
+  {
+    "id": "FCA1331",
+    "nome": "AGROMETEREOLOGIA APLICADA",
+    "ano": 2,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": ["FCA1224", "FCA1214"]
+  },
+  {
+    "id": "FCA1332",
+    "nome": "SOLOS",
+    "ano": 2,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": ["FCA1119"]
+  },
+  {
+    "id": "FCA1333",
+    "nome": "CONSTRUÇÕES RURAIS",
+    "ano": 2,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": []
+  },
+  {
+    "id": "FCA1234",
+    "nome": "MECÂNICA APLICADA",
+    "ano": 2,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 3,
+    "horas": 45,
+    "prerequisitos": ["FCA1224", "FCA1214"]
+  },
+  {
+    "id": "FCA1135",
+    "nome": "GENÉTICA GERAL",
+    "ano": 2,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": ["FCA1116"]
+  },
+  {
+    "id": "FCA1136",
+    "nome": "BIOQUÍMICA VEGETAL",
+    "ano": 2,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": ["FCA1217", "FCA1225"]
+  },
+  {
+    "id": "FCA1237",
+    "nome": "ECONOMIA",
+    "ano": 2,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 2,
+    "horas": 30,
+    "prerequisitos": []
+  },
+  {
+    "id": "FCA1338",
+    "nome": "TOPOGRAFIA e GEORREFERENCIAMENTO APLICADO",
+    "ano": 2,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 3,
+    "horas": 45,
+    "prerequisitos": ["FCA1213"]
+  },
+  {
+    "id": "FCA1341",
+    "nome": "FERTILIDADE DO SOLO",
+    "ano": 2,
+    "semestre": 2,
+    "obrigat": true,
+    "creditos": 3,
+    "horas": 45,
+    "prerequisitos": ["FCA1217", "FCA1332"]
+  },
+  {
+    "id": "FCA1342",
+    "nome": "ENTOMOLOGIA AGRICOLA",
+    "ano": 2,
+    "semestre": 2,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": ["FCA1110"]
+  },
+  {
+    "id": "FCA1343",
+    "nome": "HIDRÁULICA",
+    "ano": 2,
+    "semestre": 2,
+    "obrigat": true,
+    "creditos": 3,
+    "horas": 45,
+    "prerequisitos": ["FCA1224"]
+  },
+  {
+    "id": "FCA1345",
+    "nome": "MÁQUINAS AGRÍCOLAS",
+    "ano": 2,
+    "semestre": 2,
+    "obrigat": true,
+    "creditos": 3,
+    "horas": 45,
+    "prerequisitos": ["FCA1234"]
+  },
+  {
+    "id": "FCA1146",
+    "nome": "ANATOMIA E EXTERIOR DOS ANIMAIS DOMÉSTICOS",
+    "ano": 2,
+    "semestre": 2,
+    "obrigat": true,
+    "creditos": 2,
+    "horas": 30,
+    "prerequisitos": []
+  },
+  {
+    "id": "FCA1147",
+    "nome": "BASES DE FISIOLOGIA ANIMAL",
+    "ano": 2,
+    "semestre": 2,
+    "obrigat": true,
+    "creditos": 2,
+    "horas": 30,
+    "prerequisitos": ["FCA1110"],
+    "correquisitos": ["FCA1146"]
+  },
+  {
+    "id": "FCA1148",
+    "nome": "FISIOLOGIA VEGETAL",
+    "ano": 2,
+    "semestre": 2,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": []
+  },
+  {
+    "id": "FCA1149",
+    "nome": "MICROBIOLOGIA GERAL",
+    "ano": 2,
+    "semestre": 2,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": []
+  },
+  {
+    "id": "FCA1351",
+    "nome": "PLANTAS DANINHAS E MÉTODOS DE CONTROLE",
+    "ano": 3,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 3,
+    "horas": 45,
+    "prerequisitos": ["FCA1148", "FCA1341"]
+  },
+  {
+    "id": "FCA1352",
+    "nome": "MELHORAMENTO VEGETAL",
+    "ano": 3,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": ["FCA1217"]
+  },
+  {
+    "id": "FCA1353",
+    "nome": "NUTRIÇÃO MINERAL DE PLANTAS",
+    "ano": 3,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 2,
+    "horas": 30,
+    "prerequisitos": ["FCA1148"]
+  },
+  {
+    "id": "FCA1354",
+    "nome": "FITOPATOLOGIA GERAL",
+    "ano": 3,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": ["FCA1149"]
+  },
+  {
+    "id": "FCA1355",
+    "nome": "PRAGAS DAS PLANTAS CULTIVADAS",
+    "ano": 3,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": ["FCA1342"]
+  },
+  {
+    "id": "FCA1356",
+    "nome": "IRRIGAÇÃO E DRENAGEM",
+    "ano": 3,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": ["FCA1343"]
+  },
+  {
+    "id": "FCA1257",
+    "nome": "INFORMÁTICA APLICADA À AGRICULTURA",
+    "ano": 3,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 2,
+    "horas": 30,
+    "prerequisitos": []
+  },
+  {
+    "id": "FCA1358",
+    "nome": "CIÊNCIA E TECNOLOGIA DE ALIMENTOS DE ORIGEM VEGETAL",
+    "ano": 3,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": ["FCA1217"]
+  },
+  {
+    "id": "FCA1365",
+    "nome": "MECANIZAÇÃO AGRÍCOLA",
+    "ano": 3,
+    "semestre": 2,
+    "obrigat": true,
+    "creditos": 3,
+    "horas": 45,
+    "prerequisitos": ["FCA1234"]
+  },
+  {
+    "id": "FCA1367",
+    "nome": "PRODUÇÃO DE HORTALIÇAS, PLANTAS AROMÁTICAS E CONDIMENTARES",
+    "ano": 3,
+    "semestre": 2,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": ["FCA1148", "FCA1353"]
+  },
+  {
+    "id": "FCA1368",
+    "nome": "DOENÇAS DAS CULTURAS",
+    "ano": 3,
+    "semestre": 2,
+    "obrigat": true,
+    "creditos": 2,
+    "horas": 30,
+    "prerequisitos": ["FCA1354"]
+  },
+  {
+    "id": "FCA1371",
+    "nome": "AGRICULTURA I",
+    "ano": 4,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": ["FCA1331", "FCA1345", "FCA1355", "FCA1354", "FCA1362", "FCA1351"]
+  },
+  {
+    "id": "FCA1375",
+    "nome": "FRUTICULTURA I",
+    "ano": 4,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": ["FCA1148", "FCA1353", "FCA1352"]
+  },
+  {
+    "id": "FCA1376",
+    "nome": "GESTÃO DE NEGÓCIOS AGRÍCOLAS",
+    "ano": 4,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 2,
+    "horas": 30,
+    "prerequisitos": ["FCA1237"]
+  },
+  {
+    "id": "FCA1377",
+    "nome": "PLANTAS ORNAMENTAIS E PAISAGISMO",
+    "ano": 4,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 3,
+    "horas": 45,
+    "prerequisitos": ["FCA1148", "FCA1213"]
+  },
+  {
+    "id": "FCA1378",
+    "nome": "TRATAMENTO FITOSSANITÁRIO",
+    "ano": 4,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 2,
+    "horas": 30,
+    "prerequisitos": ["FCA1136", "FCA1365"]
+  },
+  {
+    "id": "FCA1381",
+    "nome": "AGRICULTURA II",
+    "ano": 4,
+    "semestre": 2,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": ["FCA1331", "FCA1345", "FCA1355", "FCA1354", "FCA1362", "FCA1351"]
+  },
+  {
+    "id": "FCA1391",
+    "nome": "PLANEJAMENTO AGROINDUSTRIAL",
+    "ano": 5,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 2,
+    "horas": 30,
+    "prerequisitos": ["FCA1376"]
+  },
+  {
+    "id": "FCA1392",
+    "nome": "PRODUÇÃO E TECNOLOGIA DE SEMENTES",
+    "ano": 5,
+    "semestre": 1,
+    "obrigat": true,
+    "creditos": 4,
+    "horas": 60,
+    "prerequisitos": ["FCA1371", "FCA1381", "FCA1361"]
+  }
+]
